@@ -1,0 +1,5 @@
+pagos:
+  ambiente: local
+  moneda: USD
+  monto-minimo: 100
+  monto-maximo: 1000
